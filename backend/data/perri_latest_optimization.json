@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T03:26:15.249851+00:00",
+  "generated_at_utc": "2026-12-22T17:05:53.344337+00:00",
   "job": "run_perri_optimization",
   "history_years": 5,
   "rf_annual": 0.04,
@@ -42,9 +42,9 @@
     "horizons": {
       "1y": {
         "horizon_years": 1,
-        "start": "2025-12-21",
-        "end": "2026-12-21",
-        "assets_with_valid_returns": 144,
+        "start": "2025-12-22",
+        "end": "2026-12-22",
+        "assets_with_valid_returns": 143,
         "benchmark_ticker": "SPY",
         "benchmark_status": "ok",
         "portfolio_sizes": {
@@ -57,868 +57,21 @@
                 "TIP",
                 "HYG",
                 "GOVT",
-                "JNK"
-              ],
-              "max_sharpe": [
-                "TGT",
-                "KO",
-                "CSCO",
-                "AMD",
-                "WELL"
-              ],
-              "max_return": [
-                "AMD",
-                "INTC",
-                "HUM",
-                "TXN",
-                "CSCO"
-              ]
-            },
-            "min_risk": {
-              "objective": "min_risk",
-              "portfolio_size": 5,
-              "selected_assets_count": 5,
-              "selection_mode": "exact",
-              "assets_used": [
-                "BKLN",
-                "TIP",
-                "HYG",
-                "GOVT",
-                "JNK"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.01135694966458619,
-              "volatility_annual": 0.025963213871188554,
-              "sharpe": -1.103216669458594,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 0.07184920410330614,
-              "alpha_annual": -0.03224135942933241,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 5,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_fija": 0.9999999999999999
-              },
-              "weights": [
-                {
-                  "asset": "BKLN",
-                  "weight": 0.35000000000000014
-                },
-                {
-                  "asset": "TIP",
-                  "weight": 0.35000000000000014
-                },
-                {
-                  "asset": "GOVT",
-                  "weight": 0.15955064183518525
-                },
-                {
-                  "asset": "JNK",
-                  "weight": 0.08869779320451014
-                },
-                {
-                  "asset": "HYG",
-                  "weight": 0.05175156496030443
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            },
-            "max_sharpe": {
-              "objective": "max_sharpe",
-              "portfolio_size": 5,
-              "selected_assets_count": 5,
-              "selection_mode": "exact",
-              "assets_used": [
-                "TGT",
-                "KO",
-                "CSCO",
-                "AMD",
-                "WELL"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.5097078088088215,
-              "volatility_annual": 0.15163289205031782,
-              "sharpe": 3.0976643817685265,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 0.5074174063335001,
-              "alpha_annual": 0.44429563214786383,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 5,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_variable": 1.0
-              },
-              "weights": [
-                {
-                  "asset": "KO",
-                  "weight": 0.35
-                },
-                {
-                  "asset": "WELL",
-                  "weight": 0.20959379841435957
-                },
-                {
-                  "asset": "TGT",
-                  "weight": 0.1924896186099518
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.15580136137818193
-                },
-                {
-                  "asset": "AMD",
-                  "weight": 0.09211522159750676
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            },
-            "max_return": {
-              "objective": "max_return",
-              "portfolio_size": 5,
-              "selected_assets_count": 5,
-              "selection_mode": "exact",
-              "assets_used": [
-                "AMD",
-                "INTC",
-                "HUM",
-                "TXN",
-                "CSCO"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.9160889439974688,
-              "volatility_annual": 0.563465494619741,
-              "sharpe": 1.554822704074726,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 2.34581196993961,
-              "alpha_annual": 0.7586073845369046,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 5,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_variable": 1.0
-              },
-              "weights": [
-                {
-                  "asset": "AMD",
-                  "weight": 0.3500000000000001
-                },
-                {
-                  "asset": "INTC",
-                  "weight": 0.3499999999999997
-                },
-                {
-                  "asset": "HUM",
-                  "weight": 0.2799999999999979
-                },
-                {
-                  "asset": "TXN",
-                  "weight": 0.010000000000002316
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.010000000000000004
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            }
-          },
-          "10": {
-            "portfolio_size": 10,
-            "selection_mode": "exact",
-            "candidates": {
-              "min_risk": [
-                "BKLN",
-                "TIP",
-                "HYG",
-                "GOVT",
-                "JNK",
-                "MUB",
-                "SPIP",
-                "BND",
-                "AGG",
-                "BNDX"
-              ],
-              "max_sharpe": [
-                "TGT",
-                "KO",
-                "CSCO",
-                "AMD",
-                "WELL",
-                "CVX",
-                "HUM",
-                "AMGN",
-                "EQIX",
-                "TXN"
-              ],
-              "max_return": [
-                "AMD",
-                "INTC",
-                "HUM",
-                "TXN",
-                "CSCO",
-                "TGT",
-                "COP",
-                "ASML",
-                "AMGN",
-                "EOG"
-              ]
-            },
-            "min_risk": {
-              "objective": "min_risk",
-              "portfolio_size": 10,
-              "selected_assets_count": 10,
-              "selection_mode": "exact",
-              "assets_used": [
-                "BKLN",
-                "TIP",
-                "HYG",
-                "GOVT",
-                "JNK",
-                "MUB",
-                "SPIP",
-                "BND",
-                "AGG",
-                "BNDX"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.008672205959542692,
-              "volatility_annual": 0.025439206920598135,
-              "sharpe": -1.231476835667042,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 0.06622427289149249,
-              "alpha_annual": -0.0346443986759238,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 10,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_fija": 0.9999999999999999
-              },
-              "weights": [
-                {
-                  "asset": "TIP",
-                  "weight": 0.3499999999999999
-                },
-                {
-                  "asset": "BKLN",
-                  "weight": 0.34999999999999987
-                },
-                {
-                  "asset": "MUB",
-                  "weight": 0.15565924394840636
-                },
-                {
-                  "asset": "BNDX",
-                  "weight": 0.055162839559953006
-                },
-                {
-                  "asset": "JNK",
-                  "weight": 0.03129314285998734
-                },
-                {
-                  "asset": "HYG",
-                  "weight": 0.017884773631653417
-                },
-                {
-                  "asset": "AGG",
-                  "weight": 0.010000000000000044
-                },
-                {
-                  "asset": "BND",
-                  "weight": 0.010000000000000035
-                },
-                {
-                  "asset": "GOVT",
-                  "weight": 0.009999999999999998
-                },
-                {
-                  "asset": "SPIP",
-                  "weight": 0.009999999999999998
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            },
-            "max_sharpe": {
-              "objective": "max_sharpe",
-              "portfolio_size": 10,
-              "selected_assets_count": 10,
-              "selection_mode": "exact",
-              "assets_used": [
-                "TGT",
-                "KO",
-                "CSCO",
-                "AMD",
-                "WELL",
-                "CVX",
-                "HUM",
-                "AMGN",
-                "EQIX",
-                "TXN"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.4908838159235241,
-              "volatility_annual": 0.11864484841869105,
-              "sharpe": 3.800281444436427,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 0.3480195156244443,
-              "alpha_annual": 0.43345450959283693,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 10,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_variable": 0.9999999999999999
-              },
-              "weights": [
-                {
-                  "asset": "KO",
-                  "weight": 0.25296956398606446
-                },
-                {
-                  "asset": "CVX",
-                  "weight": 0.21092867400334936
-                },
-                {
-                  "asset": "TGT",
-                  "weight": 0.11540686947179567
-                },
-                {
-                  "asset": "WELL",
-                  "weight": 0.08670269945370339
-                },
-                {
-                  "asset": "HUM",
-                  "weight": 0.0788436870007878
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.06682212290091902
-                },
-                {
-                  "asset": "AMD",
-                  "weight": 0.06508184868942059
-                },
-                {
-                  "asset": "AMGN",
-                  "weight": 0.04873354701876013
-                },
-                {
-                  "asset": "EQIX",
-                  "weight": 0.047156907368546386
-                },
-                {
-                  "asset": "TXN",
-                  "weight": 0.027354080106653203
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            },
-            "max_return": {
-              "objective": "max_return",
-              "portfolio_size": 10,
-              "selected_assets_count": 10,
-              "selection_mode": "exact",
-              "assets_used": [
-                "AMD",
-                "INTC",
-                "HUM",
-                "TXN",
-                "CSCO",
-                "TGT",
-                "COP",
-                "ASML",
-                "AMGN",
-                "EOG"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.9055751201511628,
-              "volatility_annual": 0.5600987233636415,
-              "sharpe": 1.5453974166429088,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 2.3514799862124227,
-              "alpha_annual": 0.7478096984717544,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 10,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_variable": 0.9999999999999999
-              },
-              "weights": [
-                {
-                  "asset": "AMD",
-                  "weight": 0.34999999999999676
-                },
-                {
-                  "asset": "INTC",
-                  "weight": 0.34999999999999676
-                },
-                {
-                  "asset": "HUM",
-                  "weight": 0.2300000000000072
-                },
-                {
-                  "asset": "TXN",
-                  "weight": 0.009999999999999908
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.009999999999999908
-                },
-                {
-                  "asset": "TGT",
-                  "weight": 0.009999999999999908
-                },
-                {
-                  "asset": "COP",
-                  "weight": 0.009999999999999908
-                },
-                {
-                  "asset": "ASML",
-                  "weight": 0.009999999999999908
-                },
-                {
-                  "asset": "AMGN",
-                  "weight": 0.009999999999999908
-                },
-                {
-                  "asset": "EOG",
-                  "weight": 0.009999999999999908
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            }
-          },
-          "15": {
-            "portfolio_size": 15,
-            "selection_mode": "exact",
-            "candidates": {
-              "min_risk": [
-                "BKLN",
-                "TIP",
-                "HYG",
-                "GOVT",
-                "JNK",
-                "MUB",
-                "SPIP",
-                "BND",
-                "AGG",
-                "BNDX",
-                "VCIT",
-                "IEF",
-                "LQD",
-                "EMB",
-                "TLT"
-              ],
-              "max_sharpe": [
-                "TGT",
-                "KO",
-                "CSCO",
-                "AMD",
-                "WELL",
-                "CVX",
-                "HUM",
-                "AMGN",
-                "EQIX",
-                "TXN",
-                "COP",
-                "MO",
-                "EOG",
-                "XOM",
-                "COST"
-              ],
-              "max_return": [
-                "AMD",
-                "INTC",
-                "HUM",
-                "TXN",
-                "CSCO",
-                "TGT",
-                "COP",
-                "ASML",
-                "AMGN",
-                "EOG",
-                "EQIX",
-                "CVX",
-                "DE",
-                "MO",
-                "WELL"
-              ]
-            },
-            "min_risk": {
-              "objective": "min_risk",
-              "portfolio_size": 15,
-              "selected_assets_count": 15,
-              "selection_mode": "exact",
-              "assets_used": [
-                "BKLN",
-                "TIP",
-                "HYG",
-                "GOVT",
-                "JNK",
-                "MUB",
-                "SPIP",
-                "BND",
-                "AGG",
-                "BNDX",
-                "VCIT",
-                "IEF",
-                "LQD",
-                "EMB",
-                "TLT"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.007565000246078717,
-              "volatility_annual": 0.02654226055545674,
-              "sharpe": -1.2220134636291586,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 0.06765253050045895,
-              "alpha_annual": -0.03582313353723211,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 15,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_fija": 1.0000000000000002
-              },
-              "weights": [
-                {
-                  "asset": "BKLN",
-                  "weight": 0.35
-                },
-                {
-                  "asset": "TIP",
-                  "weight": 0.32760963583633895
-                },
-                {
-                  "asset": "MUB",
-                  "weight": 0.1657085987769089
-                },
-                {
-                  "asset": "BNDX",
-                  "weight": 0.03440947430224865
-                },
-                {
-                  "asset": "JNK",
-                  "weight": 0.02114921811753108
-                },
-                {
-                  "asset": "HYG",
-                  "weight": 0.01112307296697232
-                },
-                {
-                  "asset": "TLT",
-                  "weight": 0.010000000000000037
-                },
-                {
-                  "asset": "IEF",
-                  "weight": 0.010000000000000024
-                },
-                {
-                  "asset": "VCIT",
-                  "weight": 0.010000000000000012
-                },
-                {
-                  "asset": "EMB",
-                  "weight": 0.010000000000000009
-                },
-                {
-                  "asset": "GOVT",
-                  "weight": 0.01
-                },
-                {
-                  "asset": "SPIP",
-                  "weight": 0.01
-                },
-                {
-                  "asset": "BND",
-                  "weight": 0.01
-                },
-                {
-                  "asset": "AGG",
-                  "weight": 0.01
-                },
-                {
-                  "asset": "LQD",
-                  "weight": 0.01
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            },
-            "max_sharpe": {
-              "objective": "max_sharpe",
-              "portfolio_size": 15,
-              "selected_assets_count": 15,
-              "selection_mode": "exact",
-              "assets_used": [
-                "TGT",
-                "KO",
-                "CSCO",
-                "AMD",
-                "WELL",
-                "CVX",
-                "HUM",
-                "AMGN",
-                "EQIX",
-                "TXN",
-                "COP",
-                "MO",
-                "EOG",
-                "XOM",
-                "COST"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.4914132888208532,
-              "volatility_annual": 0.11877258383799365,
-              "sharpe": 3.8006522568927443,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 0.3420268073768382,
-              "alpha_annual": 0.43428410573931947,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 15,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_variable": 0.9999999999999999
-              },
-              "weights": [
-                {
-                  "asset": "KO",
-                  "weight": 0.22858768416528039
-                },
-                {
-                  "asset": "CVX",
-                  "weight": 0.1722293077178231
-                },
-                {
-                  "asset": "TGT",
-                  "weight": 0.11267363358515237
-                },
-                {
-                  "asset": "HUM",
-                  "weight": 0.07901874931306457
-                },
-                {
-                  "asset": "WELL",
-                  "weight": 0.07866142874816255
-                },
-                {
-                  "asset": "AMD",
-                  "weight": 0.0680503892701183
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.06405045922671468
-                },
-                {
-                  "asset": "AMGN",
-                  "weight": 0.047343721000306455
-                },
-                {
-                  "asset": "EQIX",
-                  "weight": 0.046078549877526964
-                },
-                {
-                  "asset": "MO",
-                  "weight": 0.03727419254321292
-                },
-                {
-                  "asset": "TXN",
-                  "weight": 0.026031884552637725
-                },
-                {
-                  "asset": "XOM",
-                  "weight": 0.010000000000000052
-                },
-                {
-                  "asset": "EOG",
-                  "weight": 0.010000000000000028
-                },
-                {
-                  "asset": "COST",
-                  "weight": 0.01000000000000001
-                },
-                {
-                  "asset": "COP",
-                  "weight": 0.01
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            },
-            "max_return": {
-              "objective": "max_return",
-              "portfolio_size": 15,
-              "selected_assets_count": 15,
-              "selection_mode": "exact",
-              "assets_used": [
-                "AMD",
-                "INTC",
-                "HUM",
-                "TXN",
-                "CSCO",
-                "TGT",
-                "COP",
-                "ASML",
-                "AMGN",
-                "EOG",
-                "EQIX",
-                "CVX",
-                "DE",
-                "MO",
-                "WELL"
-              ],
-              "observations": 250,
-              "expected_return_annual": 0.890704637264874,
-              "volatility_annual": 0.5553430894168537,
-              "sharpe": 1.5318541879366303,
-              "benchmark_ticker": "SPY",
-              "benchmark_status": "ok",
-              "beta": 2.3437345799283436,
-              "alpha_annual": 0.7333271164149312,
-              "benchmark_return_annual": 0.0900814050597537,
-              "constraints": {
-                "long_only": true,
-                "exact_assets": 15,
-                "min_weight_per_asset": 0.01,
-                "max_weight_per_asset": 0.35
-              },
-              "weight_distribution_by_asset_type": {
-                "renta_variable": 0.9999999999999999
-              },
-              "weights": [
-                {
-                  "asset": "AMD",
-                  "weight": 0.3499999999999948
-                },
-                {
-                  "asset": "INTC",
-                  "weight": 0.34999999999999437
-                },
-                {
-                  "asset": "HUM",
-                  "weight": 0.18000000000000185
-                },
-                {
-                  "asset": "MO",
-                  "weight": 0.0100000000000014
-                },
-                {
-                  "asset": "COP",
-                  "weight": 0.01000000000000108
-                },
-                {
-                  "asset": "EOG",
-                  "weight": 0.010000000000001072
-                },
-                {
-                  "asset": "DE",
-                  "weight": 0.010000000000001065
-                },
-                {
-                  "asset": "CVX",
-                  "weight": 0.010000000000001053
-                },
-                {
-                  "asset": "ASML",
-                  "weight": 0.01000000000000105
-                },
-                {
-                  "asset": "EQIX",
-                  "weight": 0.010000000000000982
-                },
-                {
-                  "asset": "AMGN",
-                  "weight": 0.010000000000000711
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.010000000000000479
-                },
-                {
-                  "asset": "WELL",
-                  "weight": 0.010000000000000262
-                },
-                {
-                  "asset": "TXN",
-                  "weight": 0.009999999999999948
-                },
-                {
-                  "asset": "TGT",
-                  "weight": 0.009999999999999946
-                }
-              ],
-              "optimization_status": "Optimization terminated successfully"
-            }
-          }
-        }
-      },
-      "3y": {
-        "horizon_years": 3,
-        "start": "2023-12-22",
-        "end": "2026-12-21",
-        "assets_with_valid_returns": 144,
-        "benchmark_ticker": "SPY",
-        "benchmark_status": "ok",
-        "portfolio_sizes": {
-          "5": {
-            "portfolio_size": 5,
-            "selection_mode": "exact",
-            "candidates": {
-              "min_risk": [
-                "BKLN",
-                "BNDX",
-                "MUB",
-                "TIP",
                 "SPIP"
               ],
               "max_sharpe": [
+                "TGT",
+                "KO",
                 "WELL",
-                "GE",
-                "RTX",
                 "CSCO",
-                "MO"
+                "CVX"
               ],
               "max_return": [
                 "AMD",
-                "AVGO",
-                "TSM",
-                "NVDA",
-                "GE"
+                "INTC",
+                "HUM",
+                "TXN",
+                "TGT"
               ]
             },
             "min_risk": {
@@ -928,20 +81,20 @@
               "selection_mode": "exact",
               "assets_used": [
                 "BKLN",
-                "BNDX",
-                "MUB",
                 "TIP",
+                "HYG",
+                "GOVT",
                 "SPIP"
               ],
-              "observations": 750,
-              "expected_return_annual": 0.033866350760579526,
-              "volatility_annual": 0.026152674054952238,
-              "sharpe": -0.2345323933809749,
+              "observations": 251,
+              "expected_return_annual": 0.011358942493155146,
+              "volatility_annual": 0.025981181591591265,
+              "sharpe": -1.1023770187617046,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.06724128835827402,
-              "alpha_annual": -0.01494474423474361,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 0.07241472950520685,
+              "alpha_annual": -0.03163342149541405,
+              "benchmark_return_annual": 0.08132258739368808,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 5,
@@ -954,23 +107,870 @@
               "weights": [
                 {
                   "asset": "BKLN",
-                  "weight": 0.35
-                },
-                {
-                  "asset": "BNDX",
-                  "weight": 0.33487489209152904
-                },
-                {
-                  "asset": "MUB",
-                  "weight": 0.2153292890903195
+                  "weight": 0.35000000000000003
                 },
                 {
                   "asset": "TIP",
-                  "weight": 0.08979581881815113
+                  "weight": 0.35000000000000003
+                },
+                {
+                  "asset": "HYG",
+                  "weight": 0.1483511091008182
+                },
+                {
+                  "asset": "GOVT",
+                  "weight": 0.1352215942020279
                 },
                 {
                   "asset": "SPIP",
-                  "weight": 0.010000000000000175
+                  "weight": 0.016427296697153915
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            },
+            "max_sharpe": {
+              "objective": "max_sharpe",
+              "portfolio_size": 5,
+              "selected_assets_count": 5,
+              "selection_mode": "exact",
+              "assets_used": [
+                "TGT",
+                "KO",
+                "WELL",
+                "CSCO",
+                "CVX"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.4478989826627709,
+              "volatility_annual": 0.1303510743143927,
+              "sharpe": 3.12923376203991,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 0.17202211923288696,
+              "alpha_annual": 0.4007905836071225,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 5,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_variable": 1.0
+              },
+              "weights": [
+                {
+                  "asset": "KO",
+                  "weight": 0.24787409150093018
+                },
+                {
+                  "asset": "CVX",
+                  "weight": 0.2264199117187777
+                },
+                {
+                  "asset": "CSCO",
+                  "weight": 0.18510415917320305
+                },
+                {
+                  "asset": "WELL",
+                  "weight": 0.17703871776470703
+                },
+                {
+                  "asset": "TGT",
+                  "weight": 0.1635631198423821
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            },
+            "max_return": {
+              "objective": "max_return",
+              "portfolio_size": 5,
+              "selected_assets_count": 5,
+              "selection_mode": "exact",
+              "assets_used": [
+                "AMD",
+                "INTC",
+                "HUM",
+                "TXN",
+                "TGT"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.856488514659497,
+              "volatility_annual": 0.563613180309074,
+              "sharpe": 1.4486682412426042,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 2.349813781135578,
+              "alpha_annual": 0.7193881293296294,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 5,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_variable": 1.0
+              },
+              "weights": [
+                {
+                  "asset": "INTC",
+                  "weight": 0.3499999999999999
+                },
+                {
+                  "asset": "AMD",
+                  "weight": 0.3499999999999998
+                },
+                {
+                  "asset": "HUM",
+                  "weight": 0.28000000000000036
+                },
+                {
+                  "asset": "TXN",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "TGT",
+                  "weight": 0.009999999999999998
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            }
+          },
+          "10": {
+            "portfolio_size": 10,
+            "selection_mode": "exact",
+            "candidates": {
+              "min_risk": [
+                "BKLN",
+                "TIP",
+                "HYG",
+                "GOVT",
+                "SPIP",
+                "JNK",
+                "MUB",
+                "BND",
+                "AGG",
+                "BNDX"
+              ],
+              "max_sharpe": [
+                "TGT",
+                "KO",
+                "WELL",
+                "CSCO",
+                "CVX",
+                "AMD",
+                "COP",
+                "AMGN",
+                "EOG",
+                "HUM"
+              ],
+              "max_return": [
+                "AMD",
+                "INTC",
+                "HUM",
+                "TXN",
+                "TGT",
+                "CSCO",
+                "COP",
+                "EOG",
+                "AMGN",
+                "CVX"
+              ]
+            },
+            "min_risk": {
+              "objective": "min_risk",
+              "portfolio_size": 10,
+              "selected_assets_count": 10,
+              "selection_mode": "exact",
+              "assets_used": [
+                "BKLN",
+                "TIP",
+                "HYG",
+                "GOVT",
+                "SPIP",
+                "JNK",
+                "MUB",
+                "BND",
+                "AGG",
+                "BNDX"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.007949632395556646,
+              "volatility_annual": 0.025399006232087892,
+              "sharpe": -1.261874866739961,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 0.06580857759528902,
+              "alpha_annual": -0.03476974830337899,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 10,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_fija": 1.0
+              },
+              "weights": [
+                {
+                  "asset": "TIP",
+                  "weight": 0.3499999999999999
+                },
+                {
+                  "asset": "BKLN",
+                  "weight": 0.3499999999999998
+                },
+                {
+                  "asset": "MUB",
+                  "weight": 0.15819742906124806
+                },
+                {
+                  "asset": "BNDX",
+                  "weight": 0.05621262218259805
+                },
+                {
+                  "asset": "JNK",
+                  "weight": 0.02484667652402252
+                },
+                {
+                  "asset": "HYG",
+                  "weight": 0.02074327223213154
+                },
+                {
+                  "asset": "BND",
+                  "weight": 0.010000000000000044
+                },
+                {
+                  "asset": "AGG",
+                  "weight": 0.010000000000000042
+                },
+                {
+                  "asset": "GOVT",
+                  "weight": 0.009999999999999998
+                },
+                {
+                  "asset": "SPIP",
+                  "weight": 0.009999999999999998
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            },
+            "max_sharpe": {
+              "objective": "max_sharpe",
+              "portfolio_size": 10,
+              "selected_assets_count": 10,
+              "selection_mode": "exact",
+              "assets_used": [
+                "TGT",
+                "KO",
+                "WELL",
+                "CSCO",
+                "CVX",
+                "AMD",
+                "COP",
+                "AMGN",
+                "EOG",
+                "HUM"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.4937176246545366,
+              "volatility_annual": 0.12142295745648815,
+              "sharpe": 3.7366708418144574,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 0.3208133118556254,
+              "alpha_annual": 0.44046078853832404,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 10,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_variable": 1.0000000000000002
+              },
+              "weights": [
+                {
+                  "asset": "KO",
+                  "weight": 0.2495603217755846
+                },
+                {
+                  "asset": "CVX",
+                  "weight": 0.1803117949162528
+                },
+                {
+                  "asset": "TGT",
+                  "weight": 0.11840054733866072
+                },
+                {
+                  "asset": "WELL",
+                  "weight": 0.11603889928675737
+                },
+                {
+                  "asset": "CSCO",
+                  "weight": 0.07920529520173089
+                },
+                {
+                  "asset": "AMD",
+                  "weight": 0.07851255738530029
+                },
+                {
+                  "asset": "HUM",
+                  "weight": 0.0738764031776015
+                },
+                {
+                  "asset": "AMGN",
+                  "weight": 0.06081418884883113
+                },
+                {
+                  "asset": "COP",
+                  "weight": 0.03327999206928075
+                },
+                {
+                  "asset": "EOG",
+                  "weight": 0.01
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            },
+            "max_return": {
+              "objective": "max_return",
+              "portfolio_size": 10,
+              "selected_assets_count": 10,
+              "selection_mode": "exact",
+              "assets_used": [
+                "AMD",
+                "INTC",
+                "HUM",
+                "TXN",
+                "TGT",
+                "CSCO",
+                "COP",
+                "EOG",
+                "AMGN",
+                "CVX"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.8476883397983811,
+              "volatility_annual": 0.5578823403931199,
+              "sharpe": 1.4477754202243285,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 2.3394759440706805,
+              "alpha_annual": 0.7110151406440894,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 10,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_variable": 1.0000000000000002
+              },
+              "weights": [
+                {
+                  "asset": "INTC",
+                  "weight": 0.34999999999999976
+                },
+                {
+                  "asset": "AMD",
+                  "weight": 0.34999999999999815
+                },
+                {
+                  "asset": "HUM",
+                  "weight": 0.23000000000000032
+                },
+                {
+                  "asset": "TXN",
+                  "weight": 0.010000000000000649
+                },
+                {
+                  "asset": "COP",
+                  "weight": 0.010000000000000403
+                },
+                {
+                  "asset": "EOG",
+                  "weight": 0.010000000000000306
+                },
+                {
+                  "asset": "CVX",
+                  "weight": 0.010000000000000255
+                },
+                {
+                  "asset": "AMGN",
+                  "weight": 0.01000000000000016
+                },
+                {
+                  "asset": "CSCO",
+                  "weight": 0.01000000000000001
+                },
+                {
+                  "asset": "TGT",
+                  "weight": 0.009999999999999995
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            }
+          },
+          "15": {
+            "portfolio_size": 15,
+            "selection_mode": "exact",
+            "candidates": {
+              "min_risk": [
+                "BKLN",
+                "TIP",
+                "HYG",
+                "GOVT",
+                "SPIP",
+                "JNK",
+                "MUB",
+                "BND",
+                "AGG",
+                "BNDX",
+                "VCIT",
+                "IEF",
+                "LQD",
+                "EMB",
+                "TLT"
+              ],
+              "max_sharpe": [
+                "TGT",
+                "KO",
+                "WELL",
+                "CSCO",
+                "CVX",
+                "AMD",
+                "COP",
+                "AMGN",
+                "EOG",
+                "HUM",
+                "MO",
+                "EQIX",
+                "TXN",
+                "XOM",
+                "COST"
+              ],
+              "max_return": [
+                "AMD",
+                "INTC",
+                "HUM",
+                "TXN",
+                "TGT",
+                "CSCO",
+                "COP",
+                "EOG",
+                "AMGN",
+                "CVX",
+                "EQIX",
+                "ASML",
+                "WELL",
+                "MO",
+                "DE"
+              ]
+            },
+            "min_risk": {
+              "objective": "min_risk",
+              "portfolio_size": 15,
+              "selected_assets_count": 15,
+              "selection_mode": "exact",
+              "assets_used": [
+                "BKLN",
+                "TIP",
+                "HYG",
+                "GOVT",
+                "SPIP",
+                "JNK",
+                "MUB",
+                "BND",
+                "AGG",
+                "BNDX",
+                "VCIT",
+                "IEF",
+                "LQD",
+                "EMB",
+                "TLT"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.007147063973274381,
+              "volatility_annual": 0.026493866509458685,
+              "sharpe": -1.2400204407686835,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 0.06757928591180525,
+              "alpha_annual": -0.03564548697481923,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 15,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_fija": 1.0000000000000002
+              },
+              "weights": [
+                {
+                  "asset": "BKLN",
+                  "weight": 0.35
+                },
+                {
+                  "asset": "TIP",
+                  "weight": 0.33551112191717514
+                },
+                {
+                  "asset": "MUB",
+                  "weight": 0.153489850735688
+                },
+                {
+                  "asset": "BNDX",
+                  "weight": 0.03571073424603754
+                },
+                {
+                  "asset": "HYG",
+                  "weight": 0.0189886620732767
+                },
+                {
+                  "asset": "JNK",
+                  "weight": 0.016299631027822337
+                },
+                {
+                  "asset": "SPIP",
+                  "weight": 0.01000000000000022
+                },
+                {
+                  "asset": "AGG",
+                  "weight": 0.010000000000000066
+                },
+                {
+                  "asset": "VCIT",
+                  "weight": 0.010000000000000066
+                },
+                {
+                  "asset": "BND",
+                  "weight": 0.010000000000000004
+                },
+                {
+                  "asset": "GOVT",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "IEF",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "LQD",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "EMB",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "TLT",
+                  "weight": 0.01
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            },
+            "max_sharpe": {
+              "objective": "max_sharpe",
+              "portfolio_size": 15,
+              "selected_assets_count": 15,
+              "selection_mode": "exact",
+              "assets_used": [
+                "TGT",
+                "KO",
+                "WELL",
+                "CSCO",
+                "CVX",
+                "AMD",
+                "COP",
+                "AMGN",
+                "EOG",
+                "HUM",
+                "MO",
+                "EQIX",
+                "TXN",
+                "XOM",
+                "COST"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.48357134631099963,
+              "volatility_annual": 0.1178053212447963,
+              "sharpe": 3.7652912586967977,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 0.32427881386732077,
+              "alpha_annual": 0.4301713066850458,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 15,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_variable": 1.0000000000000002
+              },
+              "weights": [
+                {
+                  "asset": "KO",
+                  "weight": 0.22358665025205832
+                },
+                {
+                  "asset": "CVX",
+                  "weight": 0.16769993193968086
+                },
+                {
+                  "asset": "TGT",
+                  "weight": 0.11444534722563332
+                },
+                {
+                  "asset": "WELL",
+                  "weight": 0.08916695181595843
+                },
+                {
+                  "asset": "HUM",
+                  "weight": 0.07356406216614503
+                },
+                {
+                  "asset": "CSCO",
+                  "weight": 0.06519695830775113
+                },
+                {
+                  "asset": "AMD",
+                  "weight": 0.06496653353132067
+                },
+                {
+                  "asset": "AMGN",
+                  "weight": 0.048291780152561324
+                },
+                {
+                  "asset": "EQIX",
+                  "weight": 0.04537789032243788
+                },
+                {
+                  "asset": "MO",
+                  "weight": 0.03254340775487676
+                },
+                {
+                  "asset": "COP",
+                  "weight": 0.022923774391452274
+                },
+                {
+                  "asset": "TXN",
+                  "weight": 0.0222367121401241
+                },
+                {
+                  "asset": "EOG",
+                  "weight": 0.01000000000000007
+                },
+                {
+                  "asset": "XOM",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "COST",
+                  "weight": 0.01
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            },
+            "max_return": {
+              "objective": "max_return",
+              "portfolio_size": 15,
+              "selected_assets_count": 15,
+              "selection_mode": "exact",
+              "assets_used": [
+                "AMD",
+                "INTC",
+                "HUM",
+                "TXN",
+                "TGT",
+                "CSCO",
+                "COP",
+                "EOG",
+                "AMGN",
+                "CVX",
+                "EQIX",
+                "ASML",
+                "WELL",
+                "MO",
+                "DE"
+              ],
+              "observations": 251,
+              "expected_return_annual": 0.8342478284837672,
+              "volatility_annual": 0.557087994021849,
+              "sharpe": 1.4257134187182225,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 2.356220785881073,
+              "alpha_annual": 0.6968826891403721,
+              "benchmark_return_annual": 0.08132258739368808,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 15,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_variable": 1.0000000000000002
+              },
+              "weights": [
+                {
+                  "asset": "AMD",
+                  "weight": 0.3499999999999994
+                },
+                {
+                  "asset": "INTC",
+                  "weight": 0.3499999999999994
+                },
+                {
+                  "asset": "HUM",
+                  "weight": 0.1799999999999992
+                },
+                {
+                  "asset": "TXN",
+                  "weight": 0.01000000000000185
+                },
+                {
+                  "asset": "TGT",
+                  "weight": 0.010000000000000116
+                },
+                {
+                  "asset": "CVX",
+                  "weight": 0.010000000000000078
+                },
+                {
+                  "asset": "MO",
+                  "weight": 0.009999999999999992
+                },
+                {
+                  "asset": "CSCO",
+                  "weight": 0.009999999999999985
+                },
+                {
+                  "asset": "COP",
+                  "weight": 0.009999999999999985
+                },
+                {
+                  "asset": "EOG",
+                  "weight": 0.009999999999999985
+                },
+                {
+                  "asset": "AMGN",
+                  "weight": 0.009999999999999985
+                },
+                {
+                  "asset": "EQIX",
+                  "weight": 0.009999999999999985
+                },
+                {
+                  "asset": "ASML",
+                  "weight": 0.009999999999999985
+                },
+                {
+                  "asset": "WELL",
+                  "weight": 0.009999999999999985
+                },
+                {
+                  "asset": "DE",
+                  "weight": 0.009999999999999985
+                }
+              ],
+              "optimization_status": "Optimization terminated successfully"
+            }
+          }
+        }
+      },
+      "3y": {
+        "horizon_years": 3,
+        "start": "2023-12-23",
+        "end": "2026-12-22",
+        "assets_with_valid_returns": 143,
+        "benchmark_ticker": "SPY",
+        "benchmark_status": "ok",
+        "portfolio_sizes": {
+          "5": {
+            "portfolio_size": 5,
+            "selection_mode": "exact",
+            "candidates": {
+              "min_risk": [
+                "BKLN",
+                "BNDX",
+                "MUB",
+                "TIP",
+                "SPIP"
+              ],
+              "max_sharpe": [
+                "WELL",
+                "GE",
+                "RTX",
+                "MO",
+                "WMT"
+              ],
+              "max_return": [
+                "AMD",
+                "AVGO",
+                "TSM",
+                "NVDA",
+                "GE"
+              ]
+            },
+            "min_risk": {
+              "objective": "min_risk",
+              "portfolio_size": 5,
+              "selected_assets_count": 5,
+              "selection_mode": "exact",
+              "assets_used": [
+                "BKLN",
+                "BNDX",
+                "MUB",
+                "TIP",
+                "SPIP"
+              ],
+              "observations": 750,
+              "expected_return_annual": 0.033385309779118355,
+              "volatility_annual": 0.02616303591700697,
+              "sharpe": -0.2528257898611011,
+              "benchmark_ticker": "SPY",
+              "benchmark_status": "ok",
+              "beta": 0.06730389364465751,
+              "alpha_annual": -0.015149295916395016,
+              "benchmark_return_annual": 0.16680701269042905,
+              "constraints": {
+                "long_only": true,
+                "exact_assets": 5,
+                "min_weight_per_asset": 0.01,
+                "max_weight_per_asset": 0.35
+              },
+              "weight_distribution_by_asset_type": {
+                "renta_fija": 1.0
+              },
+              "weights": [
+                {
+                  "asset": "BKLN",
+                  "weight": 0.3499999999999999
+                },
+                {
+                  "asset": "BNDX",
+                  "weight": 0.3349065699730548
+                },
+                {
+                  "asset": "MUB",
+                  "weight": 0.2138644488144042
+                },
+                {
+                  "asset": "TIP",
+                  "weight": 0.09122898121254112
+                },
+                {
+                  "asset": "SPIP",
+                  "weight": 0.010000000000000009
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -984,18 +984,18 @@
                 "WELL",
                 "GE",
                 "RTX",
-                "CSCO",
-                "MO"
+                "MO",
+                "WMT"
               ],
               "observations": 750,
-              "expected_return_annual": 0.37370590848292357,
-              "volatility_annual": 0.1394490686718363,
-              "sharpe": 2.3930307434912272,
+              "expected_return_annual": 0.36794302657661965,
+              "volatility_annual": 0.14563504164364718,
+              "sharpe": 2.251814006268216,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.42423414277798854,
-              "alpha_annual": 0.2781155498871788,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 0.34188525389199287,
+              "alpha_annual": 0.2845895788476672,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 5,
@@ -1008,23 +1008,23 @@
               "weights": [
                 {
                   "asset": "WELL",
-                  "weight": 0.29720589910787526
+                  "weight": 0.3059221806496322
                 },
                 {
                   "asset": "MO",
-                  "weight": 0.2547216955592248
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.19404170099874013
-                },
-                {
-                  "asset": "RTX",
-                  "weight": 0.1313891449789535
+                  "weight": 0.24354482594778093
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.12264155935520639
+                  "weight": 0.1640955689516015
+                },
+                {
+                  "asset": "RTX",
+                  "weight": 0.1497499056814539
+                },
+                {
+                  "asset": "WMT",
+                  "weight": 0.1366875187695315
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1042,14 +1042,14 @@
                 "GE"
               ],
               "observations": 750,
-              "expected_return_annual": 0.5779516523081494,
-              "volatility_annual": 0.45762876765550137,
-              "sharpe": 1.1755197451072705,
+              "expected_return_annual": 0.5544584182170651,
+              "volatility_annual": 0.45870092843590016,
+              "sharpe": 1.1215552145736645,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 2.1084112751498703,
-              "alpha_annual": 0.2616718175796415,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 2.1123689680238393,
+              "alpha_annual": 0.2465952196819976,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 5,
@@ -1057,28 +1057,28 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_variable": 1.0
+                "renta_variable": 0.9999999999999998
               },
               "weights": [
                 {
                   "asset": "AMD",
-                  "weight": 0.3499999999999997
+                  "weight": 0.3500000000000001
                 },
                 {
                   "asset": "AVGO",
-                  "weight": 0.34999999999999964
+                  "weight": 0.35000000000000003
                 },
                 {
                   "asset": "TSM",
-                  "weight": 0.28000000000000036
-                },
-                {
-                  "asset": "GE",
-                  "weight": 0.010000000000000321
+                  "weight": 0.2799999999999997
                 },
                 {
                   "asset": "NVDA",
-                  "weight": 0.009999999999999997
+                  "weight": 0.010000000000000283
+                },
+                {
+                  "asset": "GE",
+                  "weight": 0.01000000000000002
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1104,13 +1104,13 @@
                 "WELL",
                 "GE",
                 "RTX",
-                "CSCO",
                 "MO",
                 "WMT",
+                "CSCO",
                 "RY",
-                "TSM",
                 "HSBC",
-                "AVGO"
+                "TSM",
+                "PM"
               ],
               "max_return": [
                 "AMD",
@@ -1120,8 +1120,8 @@
                 "GE",
                 "WELL",
                 "CSCO",
-                "RTX",
                 "LLY",
+                "RTX",
                 "C"
               ]
             },
@@ -1143,14 +1143,14 @@
                 "GOVT"
               ],
               "observations": 750,
-              "expected_return_annual": 0.034956100701101084,
-              "volatility_annual": 0.026374815592971196,
-              "sharpe": -0.19123922520402759,
+              "expected_return_annual": 0.034475137646780514,
+              "volatility_annual": 0.02638522694559378,
+              "sharpe": -0.20939226198856384,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.07059627551367113,
-              "alpha_annual": -0.014294621660919521,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 0.07064429004915292,
+              "alpha_annual": -0.01448305373798877,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 10,
@@ -1158,48 +1158,48 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_fija": 1.0000000000000002
+                "renta_fija": 1.0
               },
               "weights": [
                 {
                   "asset": "BKLN",
-                  "weight": 0.35
+                  "weight": 0.3499999999999998
                 },
                 {
                   "asset": "BNDX",
-                  "weight": 0.32442618506202064
+                  "weight": 0.32413324165929286
                 },
                 {
                   "asset": "MUB",
-                  "weight": 0.18561877439076355
+                  "weight": 0.1838387892926192
                 },
                 {
                   "asset": "TIP",
-                  "weight": 0.07995504054721589
+                  "weight": 0.08202796904808782
                 },
                 {
                   "asset": "JNK",
-                  "weight": 0.010000000000000066
+                  "weight": 0.010000000000000122
                 },
                 {
                   "asset": "BND",
-                  "weight": 0.010000000000000064
-                },
-                {
-                  "asset": "HYG",
-                  "weight": 0.010000000000000047
+                  "weight": 0.01000000000000008
                 },
                 {
                   "asset": "AGG",
-                  "weight": 0.010000000000000012
+                  "weight": 0.01000000000000007
+                },
+                {
+                  "asset": "HYG",
+                  "weight": 0.010000000000000049
                 },
                 {
                   "asset": "SPIP",
-                  "weight": 0.01
+                  "weight": 0.010000000000000024
                 },
                 {
                   "asset": "GOVT",
-                  "weight": 0.01
+                  "weight": 0.009999999999999998
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1213,23 +1213,23 @@
                 "WELL",
                 "GE",
                 "RTX",
-                "CSCO",
                 "MO",
                 "WMT",
+                "CSCO",
                 "RY",
-                "TSM",
                 "HSBC",
-                "AVGO"
+                "TSM",
+                "PM"
               ],
               "observations": 750,
-              "expected_return_annual": 0.37415022491868977,
-              "volatility_annual": 0.1284670481021098,
-              "sharpe": 2.601057857677996,
+              "expected_return_annual": 0.3682623534759685,
+              "volatility_annual": 0.12790300172966065,
+              "sharpe": 2.566494523481106,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.5025844131613895,
-              "alpha_annual": 0.2682930839320562,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 0.4835840389983091,
+              "alpha_annual": 0.266940506105821,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 10,
@@ -1237,48 +1237,48 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_variable": 0.9999999999999999
+                "renta_variable": 1.0000000000000002
               },
               "weights": [
                 {
                   "asset": "MO",
-                  "weight": 0.2563032746513068
+                  "weight": 0.24686295908920053
                 },
                 {
                   "asset": "WELL",
-                  "weight": 0.2435017456724363
+                  "weight": 0.24469385117620596
                 },
                 {
                   "asset": "RTX",
-                  "weight": 0.1212929383918685
+                  "weight": 0.11838217876444258
                 },
                 {
                   "asset": "TSM",
-                  "weight": 0.09216214536487324
-                },
-                {
-                  "asset": "WMT",
-                  "weight": 0.09184003132951293
+                  "weight": 0.11375727296584986
                 },
                 {
                   "asset": "CSCO",
-                  "weight": 0.08962425835774863
+                  "weight": 0.09814066578013732
                 },
                 {
-                  "asset": "AVGO",
-                  "weight": 0.0375020743410726
+                  "asset": "WMT",
+                  "weight": 0.09252837253801154
                 },
                 {
                   "asset": "HSBC",
-                  "weight": 0.03445502336407945
+                  "weight": 0.03611148505261922
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.023318508527101517
+                  "weight": 0.02952321463353282
                 },
                 {
                   "asset": "RY",
-                  "weight": 0.010000000000000005
+                  "weight": 0.010000000000000021
+                },
+                {
+                  "asset": "PM",
+                  "weight": 0.010000000000000009
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1296,19 +1296,19 @@
                 "GE",
                 "WELL",
                 "CSCO",
-                "RTX",
                 "LLY",
+                "RTX",
                 "C"
               ],
               "observations": 750,
-              "expected_return_annual": 0.5699313349483779,
-              "volatility_annual": 0.44245134381627127,
-              "sharpe": 1.1977166356362854,
+              "expected_return_annual": 0.5472735479541802,
+              "volatility_annual": 0.44347299979846705,
+              "sharpe": 1.1438656878427926,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 2.0514395137081762,
-              "alpha_annual": 0.261116907477372,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 2.055209677007661,
+              "alpha_annual": 0.2466585483603771,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 10,
@@ -1321,43 +1321,43 @@
               "weights": [
                 {
                   "asset": "AMD",
-                  "weight": 0.3499999999999998
+                  "weight": 0.3499999999999999
                 },
                 {
                   "asset": "AVGO",
-                  "weight": 0.3499999999999998
+                  "weight": 0.3499999999999999
                 },
                 {
                   "asset": "TSM",
-                  "weight": 0.23000000000000015
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.01000000000000016
-                },
-                {
-                  "asset": "WELL",
-                  "weight": 0.010000000000000129
+                  "weight": 0.22999999999999984
                 },
                 {
                   "asset": "NVDA",
-                  "weight": 0.009999999999999997
+                  "weight": 0.01000000000000035
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.009999999999999995
+                  "weight": 0.009999999999999998
                 },
                 {
-                  "asset": "RTX",
-                  "weight": 0.009999999999999995
+                  "asset": "WELL",
+                  "weight": 0.009999999999999998
+                },
+                {
+                  "asset": "CSCO",
+                  "weight": 0.009999999999999998
                 },
                 {
                   "asset": "LLY",
-                  "weight": 0.009999999999999995
+                  "weight": 0.009999999999999998
+                },
+                {
+                  "asset": "RTX",
+                  "weight": 0.009999999999999998
                 },
                 {
                   "asset": "C",
-                  "weight": 0.009999999999999995
+                  "weight": 0.009999999999999998
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1388,18 +1388,18 @@
                 "WELL",
                 "GE",
                 "RTX",
-                "CSCO",
                 "MO",
                 "WMT",
+                "CSCO",
                 "RY",
-                "TSM",
                 "HSBC",
-                "AVGO",
-                "TD",
+                "TSM",
                 "PM",
+                "TD",
+                "AVGO",
+                "GILD",
                 "C",
-                "VTR",
-                "KO"
+                "VTR"
               ],
               "max_return": [
                 "AMD",
@@ -1409,13 +1409,13 @@
                 "GE",
                 "WELL",
                 "CSCO",
-                "RTX",
                 "LLY",
+                "RTX",
                 "C",
-                "GS",
-                "ASML",
-                "WMT",
                 "META",
+                "WMT",
+                "GS",
+                "HSBC",
                 "TSLA"
               ]
             },
@@ -1442,14 +1442,14 @@
                 "TLT"
               ],
               "observations": 750,
-              "expected_return_annual": 0.03522783669696925,
-              "volatility_annual": 0.027734378758984213,
-              "sharpe": -0.1720667098586034,
+              "expected_return_annual": 0.03473817091907977,
+              "volatility_annual": 0.027743644326297088,
+              "sharpe": -0.18965890057683427,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.07409761495754413,
-              "alpha_annual": -0.014481690592857907,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 0.07412725102241421,
+              "alpha_annual": -0.014661684342026138,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 15,
@@ -1457,68 +1457,68 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_fija": 1.0000000000000002
+                "renta_fija": 1.0
               },
               "weights": [
                 {
                   "asset": "BKLN",
-                  "weight": 0.34999999999999987
+                  "weight": 0.3499999999999997
                 },
                 {
                   "asset": "BNDX",
-                  "weight": 0.3324437379655008
+                  "weight": 0.33250925257129305
                 },
                 {
                   "asset": "MUB",
-                  "weight": 0.16393747519393148
+                  "weight": 0.16190658442270683
                 },
                 {
                   "asset": "TIP",
-                  "weight": 0.04361878684056773
-                },
-                {
-                  "asset": "TLT",
-                  "weight": 0.010000000000000054
-                },
-                {
-                  "asset": "GOVT",
-                  "weight": 0.01000000000000002
-                },
-                {
-                  "asset": "SPIP",
-                  "weight": 0.009999999999999997
+                  "weight": 0.04558416300599984
                 },
                 {
                   "asset": "HYG",
-                  "weight": 0.009999999999999997
+                  "weight": 0.010000000000000193
                 },
                 {
                   "asset": "BND",
-                  "weight": 0.009999999999999997
-                },
-                {
-                  "asset": "JNK",
-                  "weight": 0.009999999999999997
+                  "weight": 0.010000000000000092
                 },
                 {
                   "asset": "AGG",
-                  "weight": 0.009999999999999997
+                  "weight": 0.01000000000000007
                 },
                 {
-                  "asset": "VCIT",
-                  "weight": 0.009999999999999997
+                  "asset": "SPIP",
+                  "weight": 0.010000000000000056
                 },
                 {
                   "asset": "IEF",
-                  "weight": 0.009999999999999997
+                  "weight": 0.010000000000000009
+                },
+                {
+                  "asset": "VCIT",
+                  "weight": 0.010000000000000007
                 },
                 {
                   "asset": "LQD",
-                  "weight": 0.009999999999999997
+                  "weight": 0.010000000000000007
                 },
                 {
                   "asset": "EMB",
-                  "weight": 0.009999999999999997
+                  "weight": 0.010000000000000007
+                },
+                {
+                  "asset": "JNK",
+                  "weight": 0.009999999999999993
+                },
+                {
+                  "asset": "GOVT",
+                  "weight": 0.009999999999999993
+                },
+                {
+                  "asset": "TLT",
+                  "weight": 0.009999999999999993
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1532,28 +1532,28 @@
                 "WELL",
                 "GE",
                 "RTX",
-                "CSCO",
                 "MO",
                 "WMT",
+                "CSCO",
                 "RY",
-                "TSM",
                 "HSBC",
-                "AVGO",
-                "TD",
+                "TSM",
                 "PM",
+                "TD",
+                "AVGO",
+                "GILD",
                 "C",
-                "VTR",
-                "KO"
+                "VTR"
               ],
               "observations": 750,
-              "expected_return_annual": 0.35824934432071975,
-              "volatility_annual": 0.1223331981303653,
-              "sharpe": 2.601496153003169,
+              "expected_return_annual": 0.3631888317080428,
+              "volatility_annual": 0.1247820921516433,
+              "sharpe": 2.590025749169863,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.4860320150449903,
-              "alpha_annual": 0.2545611795057936,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 0.49350106413067757,
+              "alpha_annual": 0.2606094360060837,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 15,
@@ -1561,68 +1561,68 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_variable": 0.9999999999999999
+                "renta_variable": 1.0
               },
               "weights": [
                 {
                   "asset": "MO",
-                  "weight": 0.22065981487333372
+                  "weight": 0.23163897930074667
                 },
                 {
                   "asset": "WELL",
-                  "weight": 0.20832718619641624
+                  "weight": 0.22185808112867847
                 },
                 {
                   "asset": "RTX",
-                  "weight": 0.10790530095224471
+                  "weight": 0.10316827504286558
                 },
                 {
                   "asset": "TSM",
-                  "weight": 0.08806704950751426
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.08109480048021546
+                  "weight": 0.08345895109070223
                 },
                 {
                   "asset": "WMT",
-                  "weight": 0.07654846646491305
+                  "weight": 0.081852896917763
                 },
                 {
-                  "asset": "KO",
-                  "weight": 0.06937834579466022
+                  "asset": "CSCO",
+                  "weight": 0.07696260947644872
+                },
+                {
+                  "asset": "GILD",
+                  "weight": 0.0541210843206011
                 },
                 {
                   "asset": "AVGO",
-                  "weight": 0.03964442801093653
+                  "weight": 0.038671985451645984
                 },
                 {
                   "asset": "TD",
-                  "weight": 0.03231833199764187
+                  "weight": 0.029075739239790434
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.020033481057186674
+                  "weight": 0.021638288732216415
                 },
                 {
                   "asset": "HSBC",
-                  "weight": 0.016022794664937313
+                  "weight": 0.017553109298541175
                 },
                 {
                   "asset": "VTR",
-                  "weight": 0.010000000000000042
-                },
-                {
-                  "asset": "RY",
-                  "weight": 0.010000000000000016
+                  "weight": 0.010000000000000104
                 },
                 {
                   "asset": "C",
-                  "weight": 0.010000000000000009
+                  "weight": 0.010000000000000083
+                },
+                {
+                  "asset": "RY",
+                  "weight": 0.010000000000000037
                 },
                 {
                   "asset": "PM",
-                  "weight": 0.010000000000000007
+                  "weight": 0.010000000000000012
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1640,24 +1640,24 @@
                 "GE",
                 "WELL",
                 "CSCO",
-                "RTX",
                 "LLY",
+                "RTX",
                 "C",
-                "GS",
-                "ASML",
-                "WMT",
                 "META",
+                "WMT",
+                "GS",
+                "HSBC",
                 "TSLA"
               ],
               "observations": 750,
-              "expected_return_annual": 0.559832056055043,
-              "volatility_annual": 0.43401953465686854,
-              "sharpe": 1.1977158043497211,
+              "expected_return_annual": 0.5379422254582819,
+              "volatility_annual": 0.4326328140691506,
+              "sharpe": 1.150958062507696,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 2.031688106219839,
-              "alpha_annual": 0.2536057932655914,
-              "benchmark_return_annual": 0.17103697460964745,
+              "beta": 2.0256503333475506,
+              "alpha_annual": 0.24107555793110708,
+              "benchmark_return_annual": 0.16680701269042905,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 15,
@@ -1665,68 +1665,68 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_variable": 1.0000000000000002
+                "renta_variable": 1.0
               },
               "weights": [
                 {
                   "asset": "AMD",
-                  "weight": 0.349999999999999
+                  "weight": 0.34999999999999926
                 },
                 {
                   "asset": "AVGO",
-                  "weight": 0.349999999999999
+                  "weight": 0.34999999999999826
                 },
                 {
                   "asset": "TSM",
-                  "weight": 0.18000000000000183
-                },
-                {
-                  "asset": "TSLA",
-                  "weight": 0.010000000000000092
-                },
-                {
-                  "asset": "WMT",
-                  "weight": 0.010000000000000083
-                },
-                {
-                  "asset": "CSCO",
-                  "weight": 0.01000000000000008
-                },
-                {
-                  "asset": "C",
-                  "weight": 0.010000000000000028
+                  "weight": 0.1799999999999975
                 },
                 {
                   "asset": "NVDA",
-                  "weight": 0.00999999999999997
+                  "weight": 0.010000000000001598
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.00999999999999997
+                  "weight": 0.010000000000000635
                 },
                 {
-                  "asset": "WELL",
-                  "weight": 0.00999999999999997
-                },
-                {
-                  "asset": "RTX",
-                  "weight": 0.00999999999999997
-                },
-                {
-                  "asset": "LLY",
-                  "weight": 0.00999999999999997
-                },
-                {
-                  "asset": "GS",
-                  "weight": 0.00999999999999997
-                },
-                {
-                  "asset": "ASML",
-                  "weight": 0.00999999999999997
+                  "asset": "CSCO",
+                  "weight": 0.010000000000000583
                 },
                 {
                   "asset": "META",
-                  "weight": 0.00999999999999997
+                  "weight": 0.010000000000000455
+                },
+                {
+                  "asset": "WELL",
+                  "weight": 0.010000000000000392
+                },
+                {
+                  "asset": "RTX",
+                  "weight": 0.010000000000000363
+                },
+                {
+                  "asset": "C",
+                  "weight": 0.01000000000000035
+                },
+                {
+                  "asset": "WMT",
+                  "weight": 0.010000000000000302
+                },
+                {
+                  "asset": "LLY",
+                  "weight": 0.010000000000000188
+                },
+                {
+                  "asset": "HSBC",
+                  "weight": 0.010000000000000158
+                },
+                {
+                  "asset": "GS",
+                  "weight": 0.010000000000000123
+                },
+                {
+                  "asset": "TSLA",
+                  "weight": 0.01
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1736,9 +1736,9 @@
       },
       "5y": {
         "horizon_years": 5,
-        "start": "2021-12-22",
-        "end": "2026-12-21",
-        "assets_with_valid_returns": 144,
+        "start": "2021-12-23",
+        "end": "2026-12-22",
+        "assets_with_valid_returns": 143,
         "benchmark_ticker": "SPY",
         "benchmark_status": "ok",
         "portfolio_sizes": {
@@ -1781,14 +1781,14 @@
                 "BND"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.02115609298124459,
-              "volatility_annual": 0.03432348639330949,
-              "sharpe": -0.5490091187947784,
+              "expected_return_annual": 0.020934949439500923,
+              "volatility_annual": 0.03433249092883853,
+              "sharpe": -0.5553063597982301,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.0908540468181085,
-              "alpha_annual": -0.026004819221100494,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 0.09097158183272375,
+              "alpha_annual": -0.025968315667767663,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 5,
@@ -1796,20 +1796,20 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_fija": 1.0000000000000002
+                "renta_fija": 1.0
               },
               "weights": [
                 {
-                  "asset": "BKLN",
-                  "weight": 0.35
+                  "asset": "MUB",
+                  "weight": 0.3500000000000002
                 },
                 {
-                  "asset": "MUB",
-                  "weight": 0.3499999999999989
+                  "asset": "BKLN",
+                  "weight": 0.3500000000000002
                 },
                 {
                   "asset": "BNDX",
-                  "weight": 0.280000000000001
+                  "weight": 0.2799999999999996
                 },
                 {
                   "asset": "BND",
@@ -1817,7 +1817,7 @@
                 },
                 {
                   "asset": "GOVT",
-                  "weight": 0.01
+                  "weight": 0.010000000000000007
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1835,14 +1835,14 @@
                 "HSBC"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.3576468965791417,
-              "volatility_annual": 0.18795627116906669,
-              "sharpe": 1.6900042472827008,
+              "expected_return_annual": 0.35367423818249333,
+              "volatility_annual": 0.1870114879920797,
+              "sharpe": 1.6772993015048254,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.7888832544807781,
-              "alpha_annual": 0.25546888777182075,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 0.7809823781757405,
+              "alpha_annual": 0.2544103637720686,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 5,
@@ -1855,23 +1855,23 @@
               "weights": [
                 {
                   "asset": "WELL",
-                  "weight": 0.2812173182045455
+                  "weight": 0.28980796012315607
                 },
                 {
                   "asset": "LLY",
-                  "weight": 0.24316496958294773
+                  "weight": 0.24072197847911944
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.19326428982036287
+                  "weight": 0.19184162996915227
                 },
                 {
                   "asset": "HSBC",
-                  "weight": 0.15644534282821243
+                  "weight": 0.1570891209724738
                 },
                 {
                   "asset": "AVGO",
-                  "weight": 0.12590807956393152
+                  "weight": 0.12053931045609846
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1889,14 +1889,14 @@
                 "LLY"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.4603160209712957,
-              "volatility_annual": 0.448456015959381,
-              "sharpe": 0.9372513825511172,
+              "expected_return_annual": 0.4470752363206829,
+              "volatility_annual": 0.44910525976427884,
+              "sharpe": 0.9064138695110003,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 2.0062484096029913,
-              "alpha_annual": 0.2621880209491986,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 2.0084046090784144,
+              "alpha_annual": 0.25466995568455864,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 5,
@@ -1909,23 +1909,23 @@
               "weights": [
                 {
                   "asset": "AVGO",
-                  "weight": 0.35
+                  "weight": 0.3499999999999994
                 },
                 {
                   "asset": "NVDA",
-                  "weight": 0.35
+                  "weight": 0.3499999999999993
                 },
                 {
                   "asset": "AMD",
-                  "weight": 0.28000000000000014
+                  "weight": 0.2800000000000013
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.010000000000000002
+                  "weight": 0.009999999999999985
                 },
                 {
                   "asset": "LLY",
-                  "weight": 0.01
+                  "weight": 0.009999999999999985
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -1956,8 +1956,8 @@
                 "WMT",
                 "XOM",
                 "RTX",
-                "NVDA",
-                "ABBV"
+                "ABBV",
+                "NVDA"
               ],
               "max_return": [
                 "AVGO",
@@ -1967,8 +1967,8 @@
                 "LLY",
                 "TSM",
                 "HSBC",
-                "CAT",
                 "WELL",
+                "CAT",
                 "META"
               ]
             },
@@ -1990,14 +1990,14 @@
                 "HYG"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.02145137703671084,
-              "volatility_annual": 0.03484845481743149,
-              "sharpe": -0.5322652915448918,
+              "expected_return_annual": 0.021222847646337115,
+              "volatility_annual": 0.03485730985885828,
+              "sharpe": -0.5386862161679712,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.09496715228564444,
-              "alpha_annual": -0.02603372091369428,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 0.09507932248054764,
+              "alpha_annual": -0.025992128240413935,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 10,
@@ -2005,47 +2005,47 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_fija": 0.9999999999999999
+                "renta_fija": 1.0
               },
               "weights": [
                 {
-                  "asset": "MUB",
-                  "weight": 0.35
+                  "asset": "BKLN",
+                  "weight": 0.3499999999999999
                 },
                 {
-                  "asset": "BKLN",
-                  "weight": 0.34999999999999987
+                  "asset": "MUB",
+                  "weight": 0.3499999999999998
                 },
                 {
                   "asset": "BNDX",
-                  "weight": 0.23
-                },
-                {
-                  "asset": "BND",
-                  "weight": 0.010000000000000061
-                },
-                {
-                  "asset": "AGG",
-                  "weight": 0.01000000000000006
-                },
-                {
-                  "asset": "HYG",
-                  "weight": 0.010000000000000038
-                },
-                {
-                  "asset": "SPIP",
-                  "weight": 0.010000000000000024
+                  "weight": 0.2300000000000002
                 },
                 {
                   "asset": "GOVT",
-                  "weight": 0.01
+                  "weight": 0.010000000000000151
+                },
+                {
+                  "asset": "VCIT",
+                  "weight": 0.010000000000000049
+                },
+                {
+                  "asset": "BND",
+                  "weight": 0.010000000000000026
+                },
+                {
+                  "asset": "AGG",
+                  "weight": 0.010000000000000016
                 },
                 {
                   "asset": "TIP",
                   "weight": 0.01
                 },
                 {
-                  "asset": "VCIT",
+                  "asset": "SPIP",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "HYG",
                   "weight": 0.01
                 }
               ],
@@ -2065,18 +2065,18 @@
                 "WMT",
                 "XOM",
                 "RTX",
-                "NVDA",
-                "ABBV"
+                "ABBV",
+                "NVDA"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.3195545786982077,
-              "volatility_annual": 0.1527959252958832,
-              "sharpe": 1.8295944617427555,
+              "expected_return_annual": 0.31696290930150367,
+              "volatility_annual": 0.15200138299221128,
+              "sharpe": 1.8221078246090405,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.6599225634120786,
-              "alpha_annual": 0.22754096232731294,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 0.6526217107174018,
+              "alpha_annual": 0.22743952416211527,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 10,
@@ -2084,48 +2084,48 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_variable": 0.9999999999999999
+                "renta_variable": 1.0
               },
               "weights": [
                 {
                   "asset": "XOM",
-                  "weight": 0.1694284858729147
+                  "weight": 0.17322194871483698
                 },
                 {
                   "asset": "WELL",
-                  "weight": 0.15965701880112607
+                  "weight": 0.16485663984407234
                 },
                 {
                   "asset": "LLY",
-                  "weight": 0.15015627982788168
+                  "weight": 0.14768570641769996
                 },
                 {
                   "asset": "WMT",
-                  "weight": 0.12655655810570898
+                  "weight": 0.12856435580374231
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.1256820200999451
+                  "weight": 0.12390480289521107
                 },
                 {
                   "asset": "AVGO",
-                  "weight": 0.09661535949291022
+                  "weight": 0.0923660683803224
                 },
                 {
                   "asset": "HSBC",
-                  "weight": 0.07729028756267722
+                  "weight": 0.07672876003032991
                 },
                 {
                   "asset": "ABBV",
-                  "weight": 0.07461399023683603
+                  "weight": 0.07267171791378503
                 },
                 {
                   "asset": "NVDA",
-                  "weight": 0.010000000000000014
+                  "weight": 0.010000000000000016
                 },
                 {
                   "asset": "RTX",
-                  "weight": 0.01
+                  "weight": 0.010000000000000004
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -2143,19 +2143,19 @@
                 "LLY",
                 "TSM",
                 "HSBC",
-                "CAT",
                 "WELL",
+                "CAT",
                 "META"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.4530175068713519,
-              "volatility_annual": 0.4314463803083547,
-              "sharpe": 0.9572858313845821,
+              "expected_return_annual": 0.4405216674403088,
+              "volatility_annual": 0.4320410103043289,
+              "sharpe": 0.9270454838492811,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 1.9471808863438216,
-              "alpha_annual": 0.25954507655564,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 1.949179046142675,
+              "alpha_annual": 0.2526106448332953,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 10,
@@ -2168,43 +2168,43 @@
               "weights": [
                 {
                   "asset": "AVGO",
-                  "weight": 0.3499999999999999
+                  "weight": 0.34999999999999926
                 },
                 {
                   "asset": "NVDA",
-                  "weight": 0.3499999999999999
+                  "weight": 0.34999999999999865
                 },
                 {
                   "asset": "AMD",
-                  "weight": 0.22999999999999876
-                },
-                {
-                  "asset": "GE",
-                  "weight": 0.01000000000000126
-                },
-                {
-                  "asset": "META",
-                  "weight": 0.010000000000000083
-                },
-                {
-                  "asset": "LLY",
-                  "weight": 0.009999999999999998
+                  "weight": 0.23000000000000068
                 },
                 {
                   "asset": "TSM",
-                  "weight": 0.009999999999999998
+                  "weight": 0.010000000000000606
                 },
                 {
                   "asset": "HSBC",
-                  "weight": 0.009999999999999998
+                  "weight": 0.010000000000000371
+                },
+                {
+                  "asset": "LLY",
+                  "weight": 0.010000000000000335
                 },
                 {
                   "asset": "CAT",
-                  "weight": 0.009999999999999998
+                  "weight": 0.010000000000000174
                 },
                 {
                   "asset": "WELL",
-                  "weight": 0.009999999999999998
+                  "weight": 0.010000000000000042
+                },
+                {
+                  "asset": "GE",
+                  "weight": 0.00999999999999998
+                },
+                {
+                  "asset": "META",
+                  "weight": 0.00999999999999998
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -2240,11 +2240,11 @@
                 "WMT",
                 "XOM",
                 "RTX",
-                "NVDA",
                 "ABBV",
-                "CAT",
+                "NVDA",
                 "GILD",
                 "MO",
+                "CAT",
                 "PM",
                 "AMGN"
               ],
@@ -2256,14 +2256,14 @@
                 "LLY",
                 "TSM",
                 "HSBC",
-                "CAT",
                 "WELL",
+                "CAT",
                 "META",
                 "XOM",
                 "IBM",
                 "WMT",
                 "RTX",
-                "ASML"
+                "GILD"
               ]
             },
             "min_risk": {
@@ -2289,14 +2289,14 @@
                 "TLT"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.020912790546630533,
-              "volatility_annual": 0.03675028191055264,
-              "sharpe": -0.5193758649206084,
+              "expected_return_annual": 0.020671510100536465,
+              "volatility_annual": 0.03675819931737192,
+              "sharpe": -0.5258279855490335,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.10208664524525896,
-              "alpha_annual": -0.027133449871221106,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 0.10220582396620008,
+              "alpha_annual": -0.027084251469520204,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 15,
@@ -2304,68 +2304,68 @@
                 "max_weight_per_asset": 0.35
               },
               "weight_distribution_by_asset_type": {
-                "renta_fija": 1.0000000000000002
+                "renta_fija": 1.0
               },
               "weights": [
+                {
+                  "asset": "MUB",
+                  "weight": 0.35000000000000003
+                },
                 {
                   "asset": "BKLN",
                   "weight": 0.3499999999999999
                 },
                 {
-                  "asset": "MUB",
-                  "weight": 0.34876289441299607
-                },
-                {
                   "asset": "BNDX",
-                  "weight": 0.18123710558700365
-                },
-                {
-                  "asset": "GOVT",
-                  "weight": 0.010000000000000233
-                },
-                {
-                  "asset": "AGG",
-                  "weight": 0.01000000000000007
+                  "weight": 0.17999999999999963
                 },
                 {
                   "asset": "TIP",
-                  "weight": 0.010000000000000064
+                  "weight": 0.010000000000000132
+                },
+                {
+                  "asset": "JNK",
+                  "weight": 0.010000000000000078
                 },
                 {
                   "asset": "IEF",
-                  "weight": 0.010000000000000057
+                  "weight": 0.010000000000000066
                 },
                 {
                   "asset": "LQD",
                   "weight": 0.01000000000000004
                 },
                 {
-                  "asset": "EMB",
-                  "weight": 0.010000000000000033
+                  "asset": "HYG",
+                  "weight": 0.010000000000000035
                 },
                 {
-                  "asset": "HYG",
+                  "asset": "EMB",
+                  "weight": 0.010000000000000026
+                },
+                {
+                  "asset": "VCIT",
+                  "weight": 0.01000000000000002
+                },
+                {
+                  "asset": "SPIP",
+                  "weight": 0.010000000000000004
+                },
+                {
+                  "asset": "GOVT",
                   "weight": 0.010000000000000002
                 },
                 {
                   "asset": "BND",
-                  "weight": 0.009999999999999998
+                  "weight": 0.010000000000000002
                 },
                 {
-                  "asset": "SPIP",
-                  "weight": 0.009999999999999998
-                },
-                {
-                  "asset": "VCIT",
-                  "weight": 0.009999999999999998
-                },
-                {
-                  "asset": "JNK",
-                  "weight": 0.009999999999999998
+                  "asset": "AGG",
+                  "weight": 0.010000000000000002
                 },
                 {
                   "asset": "TLT",
-                  "weight": 0.009999999999999998
+                  "weight": 0.010000000000000002
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -2384,23 +2384,23 @@
                 "WMT",
                 "XOM",
                 "RTX",
-                "NVDA",
                 "ABBV",
-                "CAT",
+                "NVDA",
                 "GILD",
                 "MO",
+                "CAT",
                 "PM",
                 "AMGN"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.3093565535281412,
-              "volatility_annual": 0.1461457722551957,
-              "sharpe": 1.843067708163314,
+              "expected_return_annual": 0.3065759022309824,
+              "volatility_annual": 0.14513108300868136,
+              "sharpe": 1.8367939982576755,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 0.6313407286095556,
-              "alpha_annual": 0.21959569327291584,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 0.6241066529466887,
+              "alpha_annual": 0.2192163467115107,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 15,
@@ -2413,63 +2413,63 @@
               "weights": [
                 {
                   "asset": "XOM",
-                  "weight": 0.1406875298894171
+                  "weight": 0.14369420167209504
                 },
                 {
                   "asset": "LLY",
-                  "weight": 0.13839289019125692
+                  "weight": 0.13470807807949653
                 },
                 {
                   "asset": "WELL",
-                  "weight": 0.1280568782017874
+                  "weight": 0.1315960504409515
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.11483286577360823
+                  "weight": 0.1125415260228527
                 },
                 {
                   "asset": "WMT",
-                  "weight": 0.09844505300163565
+                  "weight": 0.09889652036891709
                 },
                 {
                   "asset": "MO",
-                  "weight": 0.0976244572895118
+                  "weight": 0.09647284692513837
                 },
                 {
                   "asset": "AVGO",
-                  "weight": 0.09567571595403676
+                  "weight": 0.09136230810666238
                 },
                 {
                   "asset": "HSBC",
-                  "weight": 0.0694607792384239
+                  "weight": 0.06796176910126125
                 },
                 {
                   "asset": "ABBV",
-                  "weight": 0.04555048123210987
+                  "weight": 0.03985593498385112
                 },
                 {
                   "asset": "GILD",
-                  "weight": 0.020223005622808467
+                  "weight": 0.032676481065053845
                 },
                 {
                   "asset": "PM",
-                  "weight": 0.01105034360540388
+                  "weight": 0.010234283233720047
                 },
                 {
                   "asset": "CAT",
-                  "weight": 0.010000000000000049
+                  "weight": 0.01000000000000026
                 },
                 {
                   "asset": "RTX",
-                  "weight": 0.010000000000000021
-                },
-                {
-                  "asset": "AMGN",
-                  "weight": 0.010000000000000012
+                  "weight": 0.010000000000000016
                 },
                 {
                   "asset": "NVDA",
-                  "weight": 0.010000000000000002
+                  "weight": 0.010000000000000014
+                },
+                {
+                  "asset": "AMGN",
+                  "weight": 0.010000000000000007
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -2487,24 +2487,24 @@
                 "LLY",
                 "TSM",
                 "HSBC",
-                "CAT",
                 "WELL",
+                "CAT",
                 "META",
                 "XOM",
                 "IBM",
                 "WMT",
                 "RTX",
-                "ASML"
+                "GILD"
               ],
               "observations": 1253,
-              "expected_return_annual": 0.4432736780590213,
-              "volatility_annual": 0.41156755148844776,
-              "sharpe": 0.9798480871501376,
+              "expected_return_annual": 0.43175141929729804,
+              "volatility_annual": 0.4089096418113389,
+              "sharpe": 0.9580390855103456,
               "benchmark_ticker": "SPY",
               "benchmark_status": "ok",
-              "beta": 1.8709826194863777,
-              "alpha_annual": 0.2558070242392031,
-              "benchmark_return_annual": 0.11881775719557507,
+              "beta": 1.8592097382181767,
+              "alpha_annual": 0.25066760549118594,
+              "benchmark_return_annual": 0.11588375367553934,
               "constraints": {
                 "long_only": true,
                 "exact_assets": 15,
@@ -2516,64 +2516,64 @@
               },
               "weights": [
                 {
-                  "asset": "AVGO",
-                  "weight": 0.35000000000000003
+                  "asset": "NVDA",
+                  "weight": 0.34999999999999964
                 },
                 {
-                  "asset": "NVDA",
-                  "weight": 0.35000000000000003
+                  "asset": "AVGO",
+                  "weight": 0.34999999999999937
                 },
                 {
                   "asset": "AMD",
-                  "weight": 0.17999999999999824
-                },
-                {
-                  "asset": "XOM",
-                  "weight": 0.010000000000000323
-                },
-                {
-                  "asset": "WELL",
-                  "weight": 0.010000000000000274
-                },
-                {
-                  "asset": "HSBC",
-                  "weight": 0.010000000000000238
-                },
-                {
-                  "asset": "META",
-                  "weight": 0.010000000000000233
-                },
-                {
-                  "asset": "CAT",
-                  "weight": 0.010000000000000146
-                },
-                {
-                  "asset": "RTX",
-                  "weight": 0.010000000000000134
-                },
-                {
-                  "asset": "IBM",
-                  "weight": 0.010000000000000089
-                },
-                {
-                  "asset": "ASML",
-                  "weight": 0.010000000000000082
-                },
-                {
-                  "asset": "TSM",
-                  "weight": 0.010000000000000066
-                },
-                {
-                  "asset": "WMT",
-                  "weight": 0.010000000000000037
+                  "weight": 0.1799999999999984
                 },
                 {
                   "asset": "GE",
-                  "weight": 0.010000000000000002
+                  "weight": 0.010000000000001166
                 },
                 {
                   "asset": "LLY",
-                  "weight": 0.010000000000000002
+                  "weight": 0.010000000000000637
+                },
+                {
+                  "asset": "CAT",
+                  "weight": 0.010000000000000342
+                },
+                {
+                  "asset": "RTX",
+                  "weight": 0.010000000000000174
+                },
+                {
+                  "asset": "XOM",
+                  "weight": 0.01000000000000016
+                },
+                {
+                  "asset": "WELL",
+                  "weight": 0.01000000000000011
+                },
+                {
+                  "asset": "TSM",
+                  "weight": 0.010000000000000016
+                },
+                {
+                  "asset": "GILD",
+                  "weight": 0.010000000000000004
+                },
+                {
+                  "asset": "META",
+                  "weight": 0.01
+                },
+                {
+                  "asset": "HSBC",
+                  "weight": 0.009999999999999998
+                },
+                {
+                  "asset": "IBM",
+                  "weight": 0.009999999999999998
+                },
+                {
+                  "asset": "WMT",
+                  "weight": 0.009999999999999998
                 }
               ],
               "optimization_status": "Optimization terminated successfully"
@@ -2582,9 +2582,9 @@
         }
       }
     },
-    "assets_with_valid_returns": 144,
-    "start": "2021-12-22",
-    "end": "2026-12-21",
+    "assets_with_valid_returns": 143,
+    "start": "2021-12-23",
+    "end": "2026-12-22",
     "min_risk": {
       "objective": "min_risk",
       "portfolio_size": 15,
@@ -2608,14 +2608,14 @@
         "TLT"
       ],
       "observations": 1253,
-      "expected_return_annual": 0.020912790546630533,
-      "volatility_annual": 0.03675028191055264,
-      "sharpe": -0.5193758649206084,
+      "expected_return_annual": 0.020671510100536465,
+      "volatility_annual": 0.03675819931737192,
+      "sharpe": -0.5258279855490335,
       "benchmark_ticker": "SPY",
       "benchmark_status": "ok",
-      "beta": 0.10208664524525896,
-      "alpha_annual": -0.027133449871221106,
-      "benchmark_return_annual": 0.11881775719557507,
+      "beta": 0.10220582396620008,
+      "alpha_annual": -0.027084251469520204,
+      "benchmark_return_annual": 0.11588375367553934,
       "constraints": {
         "long_only": true,
         "exact_assets": 15,
@@ -2623,68 +2623,68 @@
         "max_weight_per_asset": 0.35
       },
       "weight_distribution_by_asset_type": {
-        "renta_fija": 1.0000000000000002
+        "renta_fija": 1.0
       },
       "weights": [
+        {
+          "asset": "MUB",
+          "weight": 0.35000000000000003
+        },
         {
           "asset": "BKLN",
           "weight": 0.3499999999999999
         },
         {
-          "asset": "MUB",
-          "weight": 0.34876289441299607
-        },
-        {
           "asset": "BNDX",
-          "weight": 0.18123710558700365
-        },
-        {
-          "asset": "GOVT",
-          "weight": 0.010000000000000233
-        },
-        {
-          "asset": "AGG",
-          "weight": 0.01000000000000007
+          "weight": 0.17999999999999963
         },
         {
           "asset": "TIP",
-          "weight": 0.010000000000000064
+          "weight": 0.010000000000000132
+        },
+        {
+          "asset": "JNK",
+          "weight": 0.010000000000000078
         },
         {
           "asset": "IEF",
-          "weight": 0.010000000000000057
+          "weight": 0.010000000000000066
         },
         {
           "asset": "LQD",
           "weight": 0.01000000000000004
         },
         {
-          "asset": "EMB",
-          "weight": 0.010000000000000033
+          "asset": "HYG",
+          "weight": 0.010000000000000035
         },
         {
-          "asset": "HYG",
+          "asset": "EMB",
+          "weight": 0.010000000000000026
+        },
+        {
+          "asset": "VCIT",
+          "weight": 0.01000000000000002
+        },
+        {
+          "asset": "SPIP",
+          "weight": 0.010000000000000004
+        },
+        {
+          "asset": "GOVT",
           "weight": 0.010000000000000002
         },
         {
           "asset": "BND",
-          "weight": 0.009999999999999998
+          "weight": 0.010000000000000002
         },
         {
-          "asset": "SPIP",
-          "weight": 0.009999999999999998
-        },
-        {
-          "asset": "VCIT",
-          "weight": 0.009999999999999998
-        },
-        {
-          "asset": "JNK",
-          "weight": 0.009999999999999998
+          "asset": "AGG",
+          "weight": 0.010000000000000002
         },
         {
           "asset": "TLT",
-          "weight": 0.009999999999999998
+          "weight": 0.010000000000000002
         }
       ],
       "optimization_status": "Optimization terminated successfully"
@@ -2703,23 +2703,23 @@
         "WMT",
         "XOM",
         "RTX",
-        "NVDA",
         "ABBV",
-        "CAT",
+        "NVDA",
         "GILD",
         "MO",
+        "CAT",
         "PM",
         "AMGN"
       ],
       "observations": 1253,
-      "expected_return_annual": 0.3093565535281412,
-      "volatility_annual": 0.1461457722551957,
-      "sharpe": 1.843067708163314,
+      "expected_return_annual": 0.3065759022309824,
+      "volatility_annual": 0.14513108300868136,
+      "sharpe": 1.8367939982576755,
       "benchmark_ticker": "SPY",
       "benchmark_status": "ok",
-      "beta": 0.6313407286095556,
-      "alpha_annual": 0.21959569327291584,
-      "benchmark_return_annual": 0.11881775719557507,
+      "beta": 0.6241066529466887,
+      "alpha_annual": 0.2192163467115107,
+      "benchmark_return_annual": 0.11588375367553934,
       "constraints": {
         "long_only": true,
         "exact_assets": 15,
@@ -2732,63 +2732,63 @@
       "weights": [
         {
           "asset": "XOM",
-          "weight": 0.1406875298894171
+          "weight": 0.14369420167209504
         },
         {
           "asset": "LLY",
-          "weight": 0.13839289019125692
+          "weight": 0.13470807807949653
         },
         {
           "asset": "WELL",
-          "weight": 0.1280568782017874
+          "weight": 0.1315960504409515
         },
         {
           "asset": "GE",
-          "weight": 0.11483286577360823
+          "weight": 0.1125415260228527
         },
         {
           "asset": "WMT",
-          "weight": 0.09844505300163565
+          "weight": 0.09889652036891709
         },
         {
           "asset": "MO",
-          "weight": 0.0976244572895118
+          "weight": 0.09647284692513837
         },
         {
           "asset": "AVGO",
-          "weight": 0.09567571595403676
+          "weight": 0.09136230810666238
         },
         {
           "asset": "HSBC",
-          "weight": 0.0694607792384239
+          "weight": 0.06796176910126125
         },
         {
           "asset": "ABBV",
-          "weight": 0.04555048123210987
+          "weight": 0.03985593498385112
         },
         {
           "asset": "GILD",
-          "weight": 0.020223005622808467
+          "weight": 0.032676481065053845
         },
         {
           "asset": "PM",
-          "weight": 0.01105034360540388
+          "weight": 0.010234283233720047
         },
         {
           "asset": "CAT",
-          "weight": 0.010000000000000049
+          "weight": 0.01000000000000026
         },
         {
           "asset": "RTX",
-          "weight": 0.010000000000000021
-        },
-        {
-          "asset": "AMGN",
-          "weight": 0.010000000000000012
+          "weight": 0.010000000000000016
         },
         {
           "asset": "NVDA",
-          "weight": 0.010000000000000002
+          "weight": 0.010000000000000014
+        },
+        {
+          "asset": "AMGN",
+          "weight": 0.010000000000000007
         }
       ],
       "optimization_status": "Optimization terminated successfully"
@@ -2806,24 +2806,24 @@
         "LLY",
         "TSM",
         "HSBC",
-        "CAT",
         "WELL",
+        "CAT",
         "META",
         "XOM",
         "IBM",
         "WMT",
         "RTX",
-        "ASML"
+        "GILD"
       ],
       "observations": 1253,
-      "expected_return_annual": 0.4432736780590213,
-      "volatility_annual": 0.41156755148844776,
-      "sharpe": 0.9798480871501376,
+      "expected_return_annual": 0.43175141929729804,
+      "volatility_annual": 0.4089096418113389,
+      "sharpe": 0.9580390855103456,
       "benchmark_ticker": "SPY",
       "benchmark_status": "ok",
-      "beta": 1.8709826194863777,
-      "alpha_annual": 0.2558070242392031,
-      "benchmark_return_annual": 0.11881775719557507,
+      "beta": 1.8592097382181767,
+      "alpha_annual": 0.25066760549118594,
+      "benchmark_return_annual": 0.11588375367553934,
       "constraints": {
         "long_only": true,
         "exact_assets": 15,
@@ -2835,64 +2835,64 @@
       },
       "weights": [
         {
-          "asset": "AVGO",
-          "weight": 0.35000000000000003
+          "asset": "NVDA",
+          "weight": 0.34999999999999964
         },
         {
-          "asset": "NVDA",
-          "weight": 0.35000000000000003
+          "asset": "AVGO",
+          "weight": 0.34999999999999937
         },
         {
           "asset": "AMD",
-          "weight": 0.17999999999999824
-        },
-        {
-          "asset": "XOM",
-          "weight": 0.010000000000000323
-        },
-        {
-          "asset": "WELL",
-          "weight": 0.010000000000000274
-        },
-        {
-          "asset": "HSBC",
-          "weight": 0.010000000000000238
-        },
-        {
-          "asset": "META",
-          "weight": 0.010000000000000233
-        },
-        {
-          "asset": "CAT",
-          "weight": 0.010000000000000146
-        },
-        {
-          "asset": "RTX",
-          "weight": 0.010000000000000134
-        },
-        {
-          "asset": "IBM",
-          "weight": 0.010000000000000089
-        },
-        {
-          "asset": "ASML",
-          "weight": 0.010000000000000082
-        },
-        {
-          "asset": "TSM",
-          "weight": 0.010000000000000066
-        },
-        {
-          "asset": "WMT",
-          "weight": 0.010000000000000037
+          "weight": 0.1799999999999984
         },
         {
           "asset": "GE",
-          "weight": 0.010000000000000002
+          "weight": 0.010000000000001166
         },
         {
           "asset": "LLY",
-          "weight": 0.010000000000000002
+          "weight": 0.010000000000000637
+        },
+        {
+          "asset": "CAT",
+          "weight": 0.010000000000000342
+        },
+        {
+          "asset": "RTX",
+          "weight": 0.010000000000000174
+        },
+        {
+          "asset": "XOM",
+          "weight": 0.01000000000000016
+        },
+        {
+          "asset": "WELL",
+          "weight": 0.01000000000000011
+        },
+        {
+          "asset": "TSM",
+          "weight": 0.010000000000000016
+        },
+        {
+          "asset": "GILD",
+          "weight": 0.010000000000000004
+        },
+        {
+          "asset": "META",
+          "weight": 0.01
+        },
+        {
+          "asset": "HSBC",
+          "weight": 0.009999999999999998
+        },
+        {
+          "asset": "IBM",
+          "weight": 0.009999999999999998
+        },
+        {
+          "asset": "WMT",
+          "weight": 0.009999999999999998
         }
       ],
       "optimization_status": "Optimization terminated successfully"
